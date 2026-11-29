@@ -1,0 +1,5 @@
+Python is a popular programming language.
+Python is easy to learn, and Python is useful for beginners.
+A guessing game is a fun programming project.
+A word counter can count words in a text file.
+Programming teaches problem solving and logical thinking.
